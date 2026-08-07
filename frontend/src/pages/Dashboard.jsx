@@ -1,5 +1,6 @@
 import Navbar from "../components/Navbar";
 import Sidebar from "../components/Sidebar";
+import ExpenseChart from "../components/ExpenseChart";
 import { useContext } from "react";
 import { FinanceContext } from "../context/FinanceContext";
 import "./Dashboard.css";
@@ -51,14 +52,25 @@ function Dashboard() {
                 >
                   <h3>{item.name}</h3>
                   <p>₹{item.amount}</p>
-                  <small>Category: {item.category || "Others"}</small>
+                  <small>Category: {item.category}</small>
                 </div>
               ))
             )}
           </div>
 
-        
-          
+          {/* Expense Chart */}
+          <div
+            style={{
+              marginTop: "40px",
+              background: "#fff",
+              padding: "20px",
+              borderRadius: "10px",
+              boxShadow: "0 0 10px rgba(0,0,0,0.1)",
+            }}
+          >
+            <h2>Expense Analysis</h2>
+            <ExpenseChart />
+          </div>
 
         </div>
       </div>
