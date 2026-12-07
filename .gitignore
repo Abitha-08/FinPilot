@@ -1,0 +1,29 @@
+# Dependencies
+**/node_modules/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+
+# Allow example environment files
+!**/.env.example
+
+# Production build files
+**/dist/
+
+# SQLite database files
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+# Logs
+**/*.log
+npm-debug.log*
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+.neon
+node_modules/
+.env.local

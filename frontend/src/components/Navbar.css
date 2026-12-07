@@ -1,0 +1,78 @@
+
+.finpilot-navbar {
+  height: 70px;
+  padding: 0 30px;
+  background: #ffffff;
+  border-bottom: 1px solid #e9edf5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 10;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar-left h2 {
+  color: #5965f5;
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.navbar-left span {
+  color: #929caf;
+  font-size: 12px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #718096;
+  font-size: 11px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #20b486;
+  border-radius: 50%;
+}
+
+.navbar-logout {
+  padding: 9px 17px;
+  border: 1px solid #e5e9f0;
+  background: white;
+  color: #e05c63;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.navbar-logout:hover {
+  background: #fff1f1;
+}
+
+@media (max-width: 600px) {
+  .finpilot-navbar {
+    padding: 0 14px;
+  }
+
+  .navbar-left span,
+  .navbar-status {
+    display: none;
+  }
+}

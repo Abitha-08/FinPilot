@@ -1,0 +1,132 @@
+
+.analytics-page {
+  padding: 30px;
+  width: 100%;
+}
+
+.analytics-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.analytics-page-heading h1 {
+  color: #192b49;
+  font-size: 24px;
+  margin-bottom: 7px;
+}
+
+.analytics-page-heading p {
+  color: #929caf;
+  font-size: 13px;
+}
+
+.analytics-page-heading > span {
+  background: white;
+  border: 1px solid #e9edf5;
+  border-radius: 8px;
+  padding: 10px 15px;
+  color: #5965f5;
+  font-size: 12px;
+}
+
+.analytics-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.analytics-summary-card {
+  background: white;
+  border: 1px solid #e9edf5;
+  border-radius: 12px;
+  padding: 22px;
+  border-top: 3px solid #5965f5;
+  min-width: 0;
+}
+
+.analytics-summary-card p {
+  color: #929caf;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.analytics-summary-card h2 {
+  color: #192b49;
+  font-size: 21px;
+  overflow-wrap: anywhere;
+}
+
+.analytics-charts {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+}
+
+.analytics-chart-card {
+  background: white;
+  border: 1px solid #e9edf5;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.analytics-chart-card h3 {
+  color: #192b49;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.analytics-chart-card > p {
+  color: #929caf;
+  font-size: 11px;
+  margin-bottom: 25px;
+}
+
+.analytics-bar-chart {
+  height: 320px;
+  position: relative;
+}
+
+.analytics-doughnut-chart {
+  height: 320px;
+  max-width: 350px;
+  margin: auto;
+  position: relative;
+}
+
+.analytics-empty {
+  height: 280px;
+  display: grid;
+  place-items: center;
+  color: #929caf;
+  font-size: 12px;
+}
+
+@media (max-width: 1000px) {
+  .analytics-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .analytics-charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .analytics-page {
+    padding: 16px;
+  }
+
+  .analytics-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
