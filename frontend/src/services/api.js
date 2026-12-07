@@ -2,13 +2,13 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://finpilot-backend-abitha.onrender.com/api",
   headers: {
     "Content-Type": "application/json"
   }
 });
 
-// Automatically attach the login token to API requests
+// Automatically attach the login token
 API.interceptors.request.use(
   (config) => {
     const token = localStorage.getItem("token");
